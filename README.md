@@ -13,7 +13,7 @@ This repo exists so you can practice the full contribution loop without touching
 3. Make your edit
 4. Push the branch and open a PR
 
-We aim to recieve contributions of any size, from typo fixes to new features.
+We aim to receive contributions of any size, from typo fixes to new features.
 
 ## License
 
